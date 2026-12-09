@@ -1,4 +1,6 @@
-# 🏓 Ping Pong com a Cabeça
+# 🏓 Pong com a Cabeça
+
+Alunos: Yan Lemos e Eduardo Travassos
 
 Jogo de ping pong em que a raquete é controlada pelo **movimento da cabeça**, detectado pela webcam com **OpenCV**.
 Feito em **C++17** para a disciplina de Linguagem de Programação I (2026.2).
@@ -98,3 +100,7 @@ Todos os parâmetros de jogabilidade ficam em [`src/Config.hpp`](src/Config.hpp)
 
 - [OpenCV](https://opencv.org/): captura de vídeo, detecção de rosto e desenho.
 - [miniaudio](https://miniaud.io/): reprodução de som (arquivo único, domínio público / MIT-0).
+
+## Uso de IA
+
+- Utilizamos IA para criar o diagrama de classes e organizar o README
